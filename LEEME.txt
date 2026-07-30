@@ -1,0 +1,30 @@
+VENTAS RÁPIDAS Y RECURRENTES — PÁGINA WEB COMPLETA
+=========================================================
+
+CONTENIDO DEL PAQUETE
+
+1. index.html
+   Versión recomendada para subir a un hosting. Utiliza la carpeta assets.
+
+2. ventas_rapidas_recurrentes_landing_independiente.html
+   Versión independiente con las imágenes integradas dentro del mismo archivo.
+   Puede abrirse directamente sin depender de la carpeta assets.
+
+3. assets/
+   Contiene todas las imágenes optimizadas utilizadas por index.html:
+   - mentor.webp
+   - promo.webp
+   - box.webp
+   - laptop.webp
+   - tablet.webp
+
+CÓMO PUBLICARLA
+
+- Descomprime el archivo ZIP.
+- Sube index.html y la carpeta assets al mismo directorio de tu hosting.
+- No cambies la ubicación ni el nombre de la carpeta assets.
+- Para probarla localmente, abre index.html en tu navegador.
+
+ENLACE DE PAGO CONFIGURADO
+https://pay.hotmart.com/Y106701341R?off=f4c0xvqu&checkoutMode=10
+La página está optimizada para computadora, tablet y móvil.
